@@ -1,0 +1,171 @@
+{
+  "version": "1.0.0",
+  "rss": "<LINK TO RSS FEED>",
+  "discord": {
+    "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+  },
+  "servers": [
+    {
+      "id": "ZECube-The-First-Epic-1.21.1",
+      "name": "ZECube-The-First-Epic (Minecraft 1.21.1)",
+      "description": "ZECube-The-First-Epic Running Minecraft 1.21.1 (Fabric v0.16.10)",
+      "icon": null,
+      "version": "1.0.0",
+      "address": "localhost:25565",
+      "minecraftVersion": "1.21.1",
+      "discord": {
+        "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+        "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+        "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+      },
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.16.10",
+          "name": "Fabric (fabric-loader)",
+          "type": "Fabric",
+          "artifact": {
+            "size": 1387408,
+            "MD5": "239d59118dec4324672b3d9e9d75efef",
+            "url": "https://github.com/Pyroval/repo/lib/net/fabricmc/fabric-loader/0.16.10/fabric-loader-0.16.10.jar"
+          },
+          "subModules": [
+            {
+              "id": "1.21.1-fabric-0.16.10",
+              "name": "Fabric (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2919,
+                "MD5": "73e2dd1546f6b8c5d73db1dfe1429490",
+                "url": "https://github.com/Pyroval/repo/versions/1.21.1-fabric-0.16.10/1.21.1-fabric-0.16.10.json"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.7.1",
+              "name": "Fabric (asm)",
+              "type": "Library",
+              "artifact": {
+                "size": 126093,
+                "MD5": "e2cdd32d198ad31427d298eee9d39d8d",
+                "url": "https://github.com/Pyroval/repo/lib/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.7.1",
+              "name": "Fabric (asm-analysis)",
+              "type": "Library",
+              "artifact": {
+                "size": 35126,
+                "MD5": "4cd9e7178dfb85371bba3077e40cd514",
+                "url": "https://github.com/Pyroval/repo/lib/org/ow2/asm/asm-analysis/9.7.1/asm-analysis-9.7.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.7.1",
+              "name": "Fabric (asm-commons)",
+              "type": "Library",
+              "artifact": {
+                "size": 73459,
+                "MD5": "8344aea3c8b7d707e9d35a62710e77c9",
+                "url": "https://github.com/Pyroval/repo/lib/org/ow2/asm/asm-commons/9.7.1/asm-commons-9.7.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.7.1",
+              "name": "Fabric (asm-tree)",
+              "type": "Library",
+              "artifact": {
+                "size": 51939,
+                "MD5": "e85029f613b6469989cc7cf53fe06b74",
+                "url": "https://github.com/Pyroval/repo/lib/org/ow2/asm/asm-tree/9.7.1/asm-tree-9.7.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.7.1",
+              "name": "Fabric (asm-util)",
+              "type": "Library",
+              "artifact": {
+                "size": 94519,
+                "MD5": "36d373a9cd6cad9b35db9f984c6b4bbb",
+                "url": "https://github.com/Pyroval/repo/lib/org/ow2/asm/asm-util/9.7.1/asm-util-9.7.1.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.15.4+mixin.0.8.7",
+              "name": "Fabric (sponge-mixin)",
+              "type": "Library",
+              "artifact": {
+                "size": 1494834,
+                "MD5": "991ca8be2c408fe19eb64014d8a18243",
+                "url": "https://github.com/Pyroval/repo/lib/net/fabricmc/sponge-mixin/0.15.4+mixin.0.8.7/sponge-mixin-0.15.4+mixin.0.8.7.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:intermediary:1.21.1",
+              "name": "Fabric (intermediary)",
+              "type": "Library",
+              "artifact": {
+                "size": 657725,
+                "MD5": "850be48a3406b9efdf8e64b1c2db97f8",
+                "url": "https://github.com/Pyroval/repo/lib/net/fabricmc/intermediary/1.21.1/intermediary-1.21.1.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "com.github.alexthe666:alexsmobs:2.3.0@jar",
+          "name": "Alex's Mobs Continued",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 27576059,
+            "url": "https://github.com/Pyroval/servers/ZECube-The-First-Epic-1.21.1/fabricmods/required/alexsmobs-2.3.0-fabric+1.21.1.jar",
+            "MD5": "4bb48b5f1ea6835c45102f56655e0ef4"
+          }
+        },
+        {
+          "id": "codx.codxlib:codxlib:1.6.1@jar",
+          "name": "CodxLib",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 197173,
+            "url": "https://github.com/Pyroval/servers/ZECube-The-First-Epic-1.21.1/fabricmods/required/codxlib-1.6.1-fabric+1.21.1.jar",
+            "MD5": "bd23b55998539e4f37a6d3ac64f3d56f"
+          }
+        },
+        {
+          "id": "generated.fabricmod:fabric-api:0.116.15+1.21.1@jar",
+          "name": "Fabric API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2452718,
+            "url": "https://github.com/Pyroval/servers/ZECube-The-First-Epic-1.21.1/fabricmods/required/fabric-api-0.116.15+1.21.1.jar",
+            "MD5": "e24c27a4ece4ee82ca7a55f2f5b544f4"
+          }
+        },
+        {
+          "id": "generated.fabricmod:iris:1.8.14-beta.1+mc1.21.1@jar",
+          "name": "Iris",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2791343,
+            "url": "https://github.com/Pyroval/servers/ZECube-The-First-Epic-1.21.1/fabricmods/required/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+            "MD5": "4399f0c3edfe2af7f61db3725fe5c751"
+          }
+        },
+        {
+          "id": "net.caffeinemc.mods:sodium:0.8.13+mc1.21.1@jar",
+          "name": "Sodium",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1574609,
+            "url": "https://github.com/Pyroval/servers/ZECube-The-First-Epic-1.21.1/fabricmods/required/sodium-fabric-0.8.13+mc1.21.1.jar",
+            "MD5": "5d9c08eefe9ea23cd5201e93332e3450"
+          }
+        }
+      ]
+    }
+  ]
+}
